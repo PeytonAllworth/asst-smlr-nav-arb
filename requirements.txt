@@ -1,0 +1,14 @@
+# Core analysis dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Testing framework
+pytest>=7.0.0
+
+# Financial data (for correlation analysis)
+yfinance>=0.2.18
+
+# Optional: For future dashboard development
+# streamlit>=1.28.0
+# plotly>=5.17.0

@@ -1,0 +1,8 @@
+key,value,notes
+btc_usd, 112000, Point-in-time anchor
+btc_holdings, 10900, Combined post-merger BTC
+asst_diluted_shares, 724000000, Post-merger diluted
+smlr_exchange_ratio, 21.04,ASST per SMLR
+smlr_notes_m, 96.3, SMLR long-term notes (USD millions)
+doj_settlement_m, 29.75, Ex interest (USD millions)
+etf_value_m, 25 , Conservative midpoint (USD millions)
